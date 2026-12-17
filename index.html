@@ -341,9 +341,18 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 .pg-l small{display:block;font-weight:500;font-size:13px;color:#A9BC9C}
 .pg-s{display:flex;flex-wrap:wrap;gap:4px}
 .pg-s{min-height:15px}
-.pg-s i.sn::after{background:var(--sunc)}
+.pg-s i.sn::after,.pg-s i.rx::after{background:var(--sunc)}
+.pg-row.eg i::after{background:var(--egc)}.pg-row.eg i.rx::after{background:var(--sunc)}
+.pg-row.es i::after{background:var(--grn)}.pg-row.es i.sn::after{background:var(--sunc)}
+.pg-row.es i.sn{animation:none}
+.pg-row{transition:opacity .5s}
+.pg-v small{transition:opacity .4s}
+.pg-v .rcv{display:block;color:var(--sunc);font-weight:700;font-size:13.5px;margin-top:2px}
+.ev-card{position:relative}
+.fly{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--sunc);box-shadow:0 0 12px 3px rgba(255,194,51,.6);pointer-events:none;z-index:3}
+.ev-call{transition:opacity .5s,transform .5s}
 .pg-s i{width:15px;height:15px;position:relative}
-.pg-s i::after{content:"";position:absolute;inset:0;border-radius:4px;background:var(--c);transform:scale(var(--f,0))}
+.pg-s i::after{content:"";position:absolute;inset:0;border-radius:4px;transform:scale(var(--f,0));transition:background .35s}
 .pg-v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pg-v b{display:block;font:800 23px var(--disp);letter-spacing:-.02em}
 .pg-v .snt{display:block;color:var(--sunc);font-weight:700;font-size:13.5px;margin-top:2px}
@@ -393,8 +402,8 @@ html[lang=es] .ev q{quotes:"«" "»"}
 <section class="ev" id="impacto"><div class="w">
 <div class="ev-head"><h2><span class="es">Con 88.875 €, 15 gerocultoras ganarán 6,3 M€ más en 30 años y enviarán 1,08 M€ a sus familias en Guinea Ecuatorial</span><span class="en">€88,875 lets 15 care workers earn €6.3m more over 30 years and send €1.08m to their families in Equatorial Guinea</span></h2><div><p><span class="es">Cada una gana 7,8 veces más en España que en Guinea Ecuatorial, dentro del rango de ×5 a ×30 que estima el Africa Jobs Fund.</span><span class="en">Each earns 7.8 times more in Spain than in Equatorial Guinea, within the 5–30× range the Africa Jobs Fund estimates.</span></p><details class="ev-how"><summary><span class="es">Cómo lo calculamos</span><span class="en">How we calculated this</span></summary><p><span class="es">Guinea Ecuatorial: salario mínimo de 117.304 FCFA al mes, menos el 4,5 % de seguridad social. España: salario mínimo de 2026 (17.094 € brutos al año, exento de IRPF), menos el 6,48 % de cotizaciones; los convenios del sector suelen pagar algo más. 30 años a jornada completa, sin subidas ni descuento. El punto de partida coincide con la referencia del Africa Jobs Fund (~2.000 $ al año en casa); el sueldo español es inferior a su referencia de ~50.000 $, por lo que el ×7,8 es conservador. Remesas: el 15 % de los ingresos, media mundial según el FIDA. Datos del Africa Jobs Fund: </span><span class="en">Equatorial Guinea: minimum wage of 117,304 FCFA a month, less 4.5% social security. Spain: 2026 minimum wage (€17,094 gross a year, income-tax exempt), less 6.48% contributions; sector agreements usually pay a little more. 30 years full-time, no pay rises, no discounting. The starting point matches the Africa Jobs Fund's benchmark (~$2k a year at home); Spanish pay is below its ~$50k benchmark, so 7.8× is conservative. Remittances: 15% of earnings, IFAD's global average. Africa Jobs Fund data: </span><a href="https://africajobsfund.com/thesis" rel="noopener">africajobsfund.com</a><span class="es">. Cita de Samantha Power traducida del inglés (</span><span class="en">. Samantha Power quote (</span><a href="https://techmoran.com/?p=227504" rel="noopener">TechMoran</a>). <a href="https://www.ifad.org/en/web/latest/-/sending-money-home-ten-reasons-why-remittances-matter-now-more-than-ever" rel="noopener">FIDA / IFAD</a>.</p></details></div></div>
 <div class="ev-grid">
-<div class="ev-card"><h3><span class="es">Ingresos netos acumulados, en euros de 2026</span><span class="en">Cumulative net earnings, in 2026 euros</span></h3><div class="yr" aria-hidden="true"><b><span class="ylab"><span class="es">30 años</span><span class="en">30 years</span></span></b><ol><li data-y="1"><span class="es">1 año</span><span class="en">1 year</span></li><li data-y="5"><span class="es">5 años</span><span class="en">5 years</span></li><li data-y="30" class="on"><span class="es">30 años</span><span class="en">30 years</span></li></ol></div><div class="pg"><div class="pg-row" data-rate="2049" data-sent="0"><span class="fl" title="Guinea Ecuatorial"><svg viewBox="0 0 30 30"><rect width="30" height="10" fill="#3E9A00"/><rect y="10" width="30" height="10" fill="#fff"/><rect y="20" width="30" height="10" fill="#E32118"/><path d="M0 0L11 15L0 30Z" fill="#0073CE"/></svg></span><div class="pg-l"><span class="es">Guinea Ecuatorial</span><span class="en">Equatorial Guinea</span><small><span class="es">salario mínimo</span><span class="en">minimum wage</span></small></div><div class="pg-s" aria-hidden="true"><i style=--c:var(--egc)></i><i style=--c:var(--egc)></i><i style=--c:var(--egc)></i><i style=--c:var(--egc)></i><i style=--c:var(--egc)></i><i style=--c:var(--egc)></i><i style=--c:var(--egc)></i></div><div class="pg-v"><b><span class="es">61.000 €</span><span class="en">€61,000</span></b></div></div><div class="pg-row" data-rate="15986" data-sent="0.15"><span class="fl" title="España"><svg viewBox="0 0 30 30"><rect width="30" height="30" fill="#AA151B"/><rect y="7.5" width="30" height="15" fill="#F1BF00"/></svg></span><div class="pg-l"><span class="es">España</span><span class="en">Spain</span><small><span class="es">gerocultora</span><span class="en">care worker</span></small></div><div class="pg-s" aria-hidden="true"><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i><i style=--c:var(--grn)></i></div><div class="pg-v"><b><span class="es">480.000 €</span><span class="en">€480,000</span></b><small class="snt"><span class="sv"><span class="es">72.000 €</span><span class="en">€72,000</span></span> <span class="es">a su familia</span><span class="en">to her family</span></small></div></div></div>
-<div class="pg-key"><i></i><span class="es">= 10.000 €</span><span class="en">= €10,000</span><i style="background:var(--sunc);margin-left:14px"></i><span class="es">lo que envía a su familia en Guinea Ecuatorial (15 %)</span><span class="en">what she sends to her family in Equatorial Guinea (15%)</span></div>
+<div class="ev-card"><h3><span class="es">Ingresos netos acumulados, en euros de 2026</span><span class="en">Cumulative net earnings, in 2026 euros</span></h3><div class="yr" aria-hidden="true"><b><span class="ylab"><span class="es">30 años</span><span class="en">30 years</span></span></b><ol><li data-y="1"><span class="es">1 año</span><span class="en">1 year</span></li><li data-y="5"><span class="es">5 años</span><span class="en">5 years</span></li><li data-y="30" class="on"><span class="es">30 años</span><span class="en">30 years</span></li></ol></div><div class="pg"><div class="pg-row eg" data-rate="2049"><span class=fl title="Guinea Ecuatorial"><svg viewBox="0 0 30 30"><rect width="30" height="10" fill="#3E9A00"/><rect y="10" width="30" height="10" fill="#fff"/><rect y="20" width="30" height="10" fill="#E32118"/><path d="M0 0L11 15L0 30Z" fill="#0073CE"/></svg></span><div class="pg-l"><span class="es">Guinea Ecuatorial</span><span class="en">Equatorial Guinea</span><small><span class="es">salario mínimo</span><span class="en">minimum wage</span></small></div><div class="pg-s" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="rx"></i><i class="rx"></i><i class="rx"></i><i class="rx"></i><i class="rx"></i><i class="rx"></i><i class="rx"></i><i class="rx"></i></div><div class="pg-v"><b><span class="es">61.000 €</span><span class="en">€61,000</span></b><small class="rcv">+<span class="rv2"><span class="es">72.000 €</span><span class="en">€72,000</span></span> <span class="es">desde España</span><span class="en">from Spain</span></small></div></div><div class="pg-row es" data-rate="15986"><span class=fl title="España"><svg viewBox="0 0 30 30"><rect width="30" height="30" fill="#AA151B"/><rect y="7.5" width="30" height="15" fill="#F1BF00"/></svg></span><div class="pg-l"><span class="es">España</span><span class="en">Spain</span><small><span class="es">gerocultora</span><span class="en">care worker</span></small></div><div class="pg-s" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pg-v"><b><span class="es">480.000 €</span><span class="en">€480,000</span></b><small class="snt"><span class="sv"><span class="es">72.000 €</span><span class="en">€72,000</span></span> <span class="es">a su familia</span><span class="en">to her family</span></small></div></div></div>
+<div class="pg-key"><i></i><span class="ku"><span class="es">= 10.000 €</span><span class="en">= €10,000</span></span><i style="background:var(--sunc);margin-left:14px"></i><span class="es">lo que envía a su familia en Guinea Ecuatorial (15 %)</span><span class="en">what she sends to her family in Equatorial Guinea (15%)</span></div>
 <p class="ev-call"><span class="es">Envía <b>2.398 € al año</b> a su familia: más que su sueldo neto anual en Guinea Ecuatorial (2.049 €).</span><span class="en">She sends <b>€2,398 a year</b> to her family: more than her annual net pay in Equatorial Guinea (€2,049).</span></p></div>
 <div class="ev-col"><div class="ev-card ev-15"><h3><span class="es">Primera promoción: 15 gerocultoras</span><span class="en">First cohort: 15 care workers</span></h3><ul>
 <li><strong style="--c:#C5D3BC"><span class="es" data-cu="88875" data-f="e">88.875 €</span><span class="en" data-cu="88875" data-f="e">€88,875</span></strong><span class="lb"><span class="es">coste total, de la formación al primer sueldo</span><span class="en">total cost, from training to first pay</span></span></li>
@@ -417,24 +426,64 @@ html[lang=es] .ev q{quotes:"«" "»"}
 const grp=(v,sep)=>String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,sep);
 const nf=(v,f,l)=>f=='m'?(l=='en'?'€'+(v/1e6).toFixed(v<2e6?2:1)+'m':(v/1e6).toFixed(v<2e6?2:1).replace('.',',')+' M€'):(l=='en'?'€'+grp(v,','):grp(v,'.')+' €');
 const rnd=v=>v>=1e4?Math.round(v/1e3)*1e3:Math.round(v/100)*100;
-const leaf=(r,q)=>[...r.querySelectorAll(q)].flatMap(e=>e.children.length?[...e.children].filter(c=>!c.children.length):[e]);
-const rows=[...s.querySelectorAll('.pg-row')].map(r=>({rate:+r.dataset.rate,sent:+r.dataset.sent,sq:[...r.querySelectorAll('.pg-s i')],v:leaf(r,'.pg-v b'),sv:leaf(r,'.pg-v .sv')}));
-const ylab=[...s.querySelectorAll('.ylab .es,.ylab .en,.ylab')].filter(x=>!x.children.length);
-const ticks=[...s.querySelectorAll('.yr li')];
 const lang=el=>el.classList.contains('en')?'en':'es';
-const draw=y=>{rows.forEach(r=>{const tot=r.rate*y,u=tot/1e4,su=u*r.sent;r.sq.forEach((q,i)=>{q.style.setProperty('--f',Math.max(0,Math.min(1,u-i)).toFixed(3));q.classList.toggle('sn',i+.5<su)});r.v.forEach(el=>el.textContent=nf(rnd(tot),'e',lang(el)));r.sv.forEach(el=>el.textContent=nf(rnd(tot*r.sent),'e',lang(el)))});
- const yy=Math.max(0,Math.round(y));ylab.forEach(el=>{const l=lang(el);el.textContent=l=='en'?(yy==1?'1 year':yy+' years'):(yy==1?'1 año':yy+' años')});
- ticks.forEach(t=>t.classList.toggle('on',y>=+t.dataset.y-.001))};
-// segments: [fromYear,toYear,ms]
-const seq=[[0,1,1100],[1,1,1300],[1,5,1400],[5,5,1300],[5,30,2600],[30,30,3200]];
-const total=seq.reduce((a,b)=>a+b[2],0);let t0=null,raf=null,vis=false;
-const ease=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
-const tick=now=>{if(!vis){raf=null;return}if(t0==null)t0=now;let e=(now-t0)%total,y=30;for(const [a,b,d] of seq){if(e<=d){y=a+(b-a)*ease(d?e/d:1);break}e-=d}draw(y);raf=requestAnimationFrame(tick)};
-const cu=()=>s.querySelectorAll('[data-cu]').forEach(el=>{const to=+el.dataset.cu,f=el.dataset.f,l=lang(el);const a=performance.now(),d=1600;const st=t=>{const k=Math.min(1,(t-a)/d),e=1-Math.pow(1-k,3);el.textContent=nf(to*e,f,l);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
-const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(red||!('IntersectionObserver' in window)){draw(30);return}
-draw(0);let once=false;
-new IntersectionObserver(e=>{e.forEach(x=>{vis=x.isIntersecting;if(vis){if(!once){once=true;cu()}if(!raf){t0=null;raf=requestAnimationFrame(tick)}}})},{threshold:.25}).observe(s)})();
+const leaf=(r,q)=>[...r.querySelectorAll(q)].flatMap(e=>e.children.length?[...e.children].filter(c=>!c.children.length):[e]);
+const card=s.querySelector('.ev-card');
+const EG=s.querySelector('.pg-row.eg'),ES=s.querySelector('.pg-row.es');
+const egSq=[...EG.querySelectorAll('.pg-s i:not(.rx)')],rxSq=[...EG.querySelectorAll('.pg-s i.rx')],esSq=[...ES.querySelectorAll('.pg-s i')];
+const egV=leaf(EG,'.pg-v b'),esV=leaf(ES,'.pg-v b'),rcv=EG.querySelector('.rcv'),rv2=leaf(EG,'.rv2'),snt=ES.querySelector('.snt'),sv=leaf(ES,'.sv');
+const ku=leaf(s,'.ku'),ylab=leaf(s,'.ylab'),ticks=[...s.querySelectorAll('.yr li')],call=s.querySelector('.ev-call');
+const R1=2049,R2=15986,SH=.15;
+const setSq=(arr,u)=>arr.forEach((q,i)=>q.style.setProperty('--f',Math.max(0,Math.min(1,u-i)).toFixed(3)));
+const setYear=y=>{const yy=Math.max(0,Math.round(y));ylab.forEach(el=>el.textContent=lang(el)=='en'?(yy==1?'1 year':yy+' years'):(yy==1?'1 año':yy+' años'));ticks.forEach(t=>t.classList.toggle('on',y>=+t.dataset.y-.001))};
+const vals=(arr,v)=>arr.forEach(el=>el.textContent=nf(rnd(v),'e',lang(el)));
+// state -> DOM
+const draw=st=>{const unit=st.unit;
+ const eu=R1*st.egY/unit;egSq.forEach((q,i)=>q.style.display=(unit>2000&&i>=Math.ceil(eu))?'none':'');
+ setSq(egSq,eu);vals(egV,R1*st.egY);
+ ES.style.opacity=st.esO;setSq(esSq,R2*st.esY/unit);vals(esV,R2*st.esY);
+ const su=R2*st.esY*SH/unit;esSq.forEach((q,i)=>q.classList.toggle('sn',st.hl>0&&i+.5<su*Math.min(1,st.hl*1.0001)));
+ snt.style.opacity=st.hl>0?1:0;vals(sv,R2*st.esY*SH);
+ setSq(rxSq,R2*30*SH/unit*st.arr);rcv.style.opacity=st.arr>0?1:0;vals(rv2,R2*30*SH*st.arr);
+ call.style.opacity=st.call;call.style.transform=st.call<1?'translateY(8px)':'none';
+ ku.forEach(el=>el.textContent=lang(el)=='en'?(unit<5000?'= €2,000':'= €10,000'):(unit<5000?'= 2.000 €':'= 10.000 €'));
+ setYear(st.yr)};
+const E=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+const lerp=(a,b,k)=>a+(b-a)*k;
+// phases: [ms, fn(k) -> partial state]
+const base={unit:2000,egY:0,esO:0,esY:0,hl:0,arr:0,call:0,yr:0};
+const grow=(key,a,b)=>k=>({[key]:lerp(a,b,E(k)),yr:lerp(a,b,E(k))});
+const hold=(o={})=>k=>o;
+const P=[[200,hold({})],
+ [900,grow('egY',0,1)],[700,hold({egY:1,yr:1})],[1000,grow('egY',1,5)],[700,hold({egY:5,yr:5})],[1800,grow('egY',5,30)],[1300,hold({egY:30,yr:30})],
+ [900,k=>({egY:30,yr:30,unit:lerp(2000,10000,E(k))})],[300,hold({egY:30,unit:1e4,yr:0})],
+ [400,k=>({egY:30,unit:1e4,esO:k,yr:0})],
+ [700,k=>({egY:30,unit:1e4,esO:1,esY:lerp(0,1,E(k)),yr:lerp(0,1,E(k))})],[500,hold({egY:30,unit:1e4,esO:1,esY:1,yr:1})],
+ [800,k=>({egY:30,unit:1e4,esO:1,esY:lerp(1,5,E(k)),yr:lerp(1,5,E(k))})],[500,hold({egY:30,unit:1e4,esO:1,esY:5,yr:5})],
+ [1700,k=>({egY:30,unit:1e4,esO:1,esY:lerp(5,30,E(k)),yr:lerp(5,30,E(k))})],[900,hold({egY:30,unit:1e4,esO:1,esY:30,yr:30})],
+ [700,k=>({egY:30,unit:1e4,esO:1,esY:30,yr:30,hl:Math.max(.01,k)}),'hl'],
+ [1500,k=>({egY:30,unit:1e4,esO:1,esY:30,yr:30,hl:1}),'fly'],
+ [800,k=>({egY:30,unit:1e4,esO:1,esY:30,yr:30,hl:1,arr:E(k)})],
+ [600,k=>({egY:30,unit:1e4,esO:1,esY:30,yr:30,hl:1,arr:1,call:k})],
+ [4200,hold({egY:30,unit:1e4,esO:1,esY:30,yr:30,hl:1,arr:1,call:1})],
+ [600,k=>({egY:lerp(30,0,k),unit:1e4,esO:1-k,esY:30,yr:0,hl:1,arr:1-k,call:1-k})]];
+const total=P.reduce((a,p)=>a+p[0],0);
+let flew=-1;
+const fly=()=>{const cb=card.getBoundingClientRect();const tgt=EG.querySelector('.fl').getBoundingClientRect();const src=esSq.filter(q=>q.classList.contains('sn'));
+ src.forEach((q,i)=>{const r=q.getBoundingClientRect();const d=document.createElement('span');d.className='fly';card.appendChild(d);
+  const x0=r.left-cb.left+2,y0=r.top-cb.top+2,x1=tgt.left-cb.left+12,y1=tgt.top-cb.top+12;
+  d.style.left=x0+'px';d.style.top=y0+'px';
+  const a=d.animate([{transform:'translate(0,0) scale(.6)',opacity:0},{transform:`translate(${(x1-x0)*.5}px,${(y1-y0)*.5-40}px) scale(1.2)`,opacity:1,offset:.5},{transform:`translate(${x1-x0}px,${y1-y0}px) scale(.5)`,opacity:.2}],{duration:1100,delay:i*70,easing:'cubic-bezier(.45,.05,.4,1)',fill:'forwards'});
+  a.onfinish=()=>d.remove()})};
+let t0=null,raf=null,vis=false,loop=0;
+const tick=now=>{if(!vis){raf=null;return}if(t0==null)t0=now;const el=now-t0;const L=Math.floor(el/total);let e=el%total;
+ let st=Object.assign({},base);for(const [d,fn,tag] of P){if(e<=d){Object.assign(st,fn(d?e/d:1));if(tag=='fly'&&flew!==L){flew=L;fly()}break}e-=d}
+ draw(st);raf=requestAnimationFrame(tick)};
+const cu=()=>s.querySelectorAll('[data-cu]').forEach(el=>{const to=+el.dataset.cu,f=el.dataset.f,l=lang(el);const a=performance.now(),d=1600;const stp=t=>{const k=Math.min(1,(t-a)/d),e=1-Math.pow(1-k,3);el.textContent=nf(to*e,f,l);if(k<1)requestAnimationFrame(stp)};requestAnimationFrame(stp)});
+const fin={unit:1e4,egY:30,esO:1,esY:30,hl:1,arr:1,call:1,yr:30};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){draw(fin);return}
+draw(base);let once=false;
+new IntersectionObserver(e=>{e.forEach(x=>{vis=x.isIntersecting;if(vis){if(!once){once=true;cu()}if(!raf){t0=null;flew=-1;raf=requestAnimationFrame(tick)}}})},{threshold:.25}).observe(s)})();
 </script>
 
 <style>
