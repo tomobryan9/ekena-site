@@ -89,7 +89,8 @@ header svg{height:32px;width:auto;display:block}
 .goal{margin-top:26px;background:rgba(255,255,255,.06);border-radius:20px;padding:22px}
 .goal strong{font-family:var(--disp);font-size:44px;font-weight:800;display:block;line-height:1;color:var(--sun)}
 .goal span{color:#c5d3bb;font-size:15px}
-.card{background:#fff;color:var(--ink);border-radius:26px;padding:30px}
+.card{background:#fff;color:var(--ink);border-radius:26px;padding:22px}
+.gfm-embed{min-height:420px}
 .card h3{margin-bottom:6px}
 .amts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0 8px}
 .amts button{all:unset;cursor:pointer;text-align:center;border:2px solid var(--ln);border-radius:16px;padding:14px 4px;font-family:var(--disp);font-weight:800;font-size:22px;transition:border-color .15s,background .15s}
@@ -127,7 +128,7 @@ footer a{color:#cfe0c2}
 
 <header><div class="w">
 <a href="https://ekena.co" aria-label="ekena, inicio"><span class="lg-c"><svg viewBox="-75 25 670 190" role="img" aria-label="ekena"><path fill="#1874CD" stroke="#1874CD" stroke-width="8" stroke-linejoin="round" d="M-58,196 L-14,196 L-36,158 Z"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M13,150 L87,150 A37,37 0 1 0 71.2,180.3"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M133,53 L133,187 M185,113 L133,163 M149,148 L185,187"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M227,150 L301,150 A37,37 0 1 0 285.2,180.3"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M343,187 L343,113 M343,148 A32,32 0 0 1 407,148 L407,187"/><circle stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" cx="486" cy="150" r="37"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M523,113 L523,187"/><circle cx="568" cy="185" r="15" fill="#E0281E"/></svg></span><span class="lg-w"><svg viewBox="-75 25 670 190" role="img" aria-label="ekena"><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" d="M-58,196 L-14,196 L-36,158 Z"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M13,150 L87,150 A37,37 0 1 0 71.2,180.3"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M133,53 L133,187 M185,113 L133,163 M149,148 L185,187"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M227,150 L301,150 A37,37 0 1 0 285.2,180.3"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M343,187 L343,113 M343,148 A32,32 0 0 1 407,148 L407,187"/><circle stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" cx="486" cy="150" r="37"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M523,113 L523,187"/><circle cx="568" cy="185" r="15" fill="#FFFFFF"/></svg></span></a>
-<a class="btn" href="#aportar">Quiero aportar</a>
+<a class="btn" href="#aportar">Aportar</a>
 </div></header>
 
 <main>
@@ -136,7 +137,7 @@ footer a{color:#cfe0c2}
   <span class="tag"><b>Primer Sueldo</b>Campaña 2027</span>
   <h1>Invierte en el primer sueldo de una ecuatoguineana en España.</h1>
   <p>Financiamos la formación profesional de gerocultoras de Guinea Ecuatorial. Cuando empiezan a trabajar, devuelven el coste sin intereses, y ese dinero forma a la siguiente.</p>
-  <a class="btn" href="#aportar">Quiero aportar</a>
+  <a class="btn" href="#aportar">Aportar ahora</a>
  </div>
  <div class="ledger" aria-label="Coste y rendimiento por persona">
   <h3>Por cada gerocultora, en euros</h3>
@@ -178,21 +179,13 @@ footer a{color:#cfe0c2}
 
 <section class="pledge" id="aportar"><div class="w">
  <div>
-  <h2>Compromete tu aportación</h2>
-  <p>Estamos recogiendo compromisos para la primera promoción, prevista para 2027. Todavía no cobramos nada: te escribiremos cuando se abran las aportaciones, con el detalle de quién custodia el dinero y cómo se rinde cuentas.</p>
+  <h2>Aporta ahora</h2>
+  <p>Lo que se recaude financia la formación de la primera promoción, prevista para 2027. Publicaremos en esta página lo recaudado y en qué se ha usado.</p>
   <div class="goal"><strong>19.500 €</strong><span>Objetivo: la formación de las 15 primeras gerocultoras.</span></div>
  </div>
  <div class="card">
-  <h3>¿Cuánto quieres aportar?</h3>
-  <div class="amts" role="group" aria-label="Importe">
-   <button type="button" data-a="50" aria-pressed="false">50 €<small>16 horas</small></button>
-   <button type="button" data-a="100" aria-pressed="true">100 €<small>32 horas</small></button>
-   <button type="button" data-a="250" aria-pressed="false">250 €<small>80 horas</small></button>
-   <button type="button" data-a="1300" aria-pressed="false">1.300 €<small>Formación completa</small></button>
-  </div>
-  <p class="what" id="what" aria-live="polite"></p>
-  <a class="btn" id="go" href="mailto:hola@ekena.co"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Enviar mi compromiso</a>
-  <p class="fine">Se abrirá un correo a hola@ekena.co con tu compromiso. No es un pago ni te obliga a nada. Para empresas, asociaciones o importes mayores, escríbenos directamente.</p>
+  <div class="gfm-embed" data-url="https://www.gofundme.com/f/primer-sueldo-formacion-para-15-gerocultoras-ecuatoguineana/widget/large?attribution_id=sl%3A74aab842-67d5-4460-adf9-8debdc407bbf"></div>
+  <p class="fine">¿No se ve el formulario? <a href="https://gofund.me/fac9e0908" rel="noopener">Aporta directamente en GoFundMe</a>. Pago seguro con tarjeta, Apple Pay o Google Pay. Son donaciones: no se devuelven al donante ni dan derecho a desgravación fiscal. Para empresas, asociaciones o importes mayores, escríbenos a <a href="mailto:hola@ekena.co">hola@ekena.co</a>.</p>
  </div>
 </div></section>
 </main>
@@ -200,17 +193,9 @@ footer a{color:#cfe0c2}
 <footer><div class="w"><span>© 2026 ekena</span><span><a href="https://ekena.co">ekena.co</a> · <a href="mailto:hola@ekena.co">hola@ekena.co</a></span></div></footer>
 
 <script>
-const H={50:'16 horas de formación profesional.',100:'32 horas de formación profesional.',250:'80 horas de formación profesional.',1300:'Una formación completa: 420 horas y el certificado profesional oficial.'};
-const btns=[...document.querySelectorAll('.amts button')],what=document.getElementById('what'),go=document.getElementById('go');
-function set(a){btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.a==a));
- const eur=Number(a).toLocaleString('es-ES')+' €';
- what.textContent='Con '+eur+': '+H[a];
- const s='Primer Sueldo: me comprometo con '+eur;
- const body='Hola, equipo de ekena:\n\nMe comprometo a aportar '+eur+' a la campaña Primer Sueldo cuando se abran las aportaciones.\n\nNombre:\nCiudad:\nTeléfono (opcional):\n\nGracias.';
- go.href='mailto:hola@ekena.co?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(body);}
-btns.forEach(b=>b.onclick=()=>set(b.dataset.a));set(100);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.4});
 document.querySelectorAll('.bar').forEach(b=>io.observe(b));
 </script>
+<script defer src="https://www.gofundme.com/static/js/embed.js"></script>
 </body>
 </html>
