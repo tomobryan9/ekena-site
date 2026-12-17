@@ -213,20 +213,93 @@ footer a{color:#cfe0c2}
  <p class="lead">El mismo euro forma a más de una persona.</p>
  <div class="steps">
   <div class="st"><div class="k" style="background:var(--g)"><svg class="ic"><use href="#i-cap"/></svg></div><small>1</small><h3>Paga su formación</h3><p>420 horas de clases y prácticas en residencias, en un centro acreditado por la Comunidad de Madrid.</p></div>
-  <div class="st"><div class="k" style="background:var(--b)"><svg class="ic"><use href="#i-wallet"/></svg></div><small>2</small><h3>Trabaja y lo devuelve</h3><p>Con su sueldo de gerocultora, unos 1.312 € netos al mes, devuelve el coste en cuotas pequeñas y sin intereses.</p></div>
+  <div class="st"><div class="k" style="background:var(--b)"><svg class="ic"><use href="#i-wallet"/></svg></div><small>2</small><h3>Trabaja y lo devuelve</h3><p>Con su sueldo de gerocultora, unos 1.330 € netos al mes, devuelve el coste en cuotas pequeñas y sin intereses.</p></div>
   <div class="st"><div class="k" style="background:var(--r)"><svg class="ic"><use href="#i-loop"/></svg></div><small>3</small><h3>Forma a la siguiente</h3><p>Lo devuelto paga otra plaza. Y así, una detrás de otra.</p></div>
  </div>
 </div></section>
 
-<section class="why"><div class="w">
- <h2>Por qué funciona</h2>
- <p class="lead">Trabajar en otro país sube los ingresos más que casi cualquier otro programa. La comunidad ecuatoguineana en España lo sabe por experiencia; los economistas lo han medido.</p>
- <div class="grid">
-  <div class="c c1"><div class="n">×11</div><p>Por cada euro invertido en llegar a España, unos 11 euros de salario adicional en cinco años.</p><small>Estimación de ekena: 5.925 € de coste por persona frente a 68.000 € de salario adicional.</small></div>
-  <div class="c c2"><div class="n">×2,7 a ×7</div><p>Lo que multiplica su sueldo el mismo trabajador, con la misma formación, al trabajar en EE. UU.</p><a href="https://www.cgdev.org/publication/place-premium-wage-differences-identical-workers-across-us-border-working-paper-148" rel="noopener">Clemens, Montenegro y Pritchett</a></div>
-  <div class="c c3"><div class="n">+30–40 %</div><p>Ingresos por persona en los hogares del programa de empleo temporal de Nueva Zelanda.</p><a href="https://blogs.worldbank.org/en/allaboutfinance/the-most-effective-development-intervention-we-have-evidence-for" rel="noopener">Gibson y McKenzie, Banco Mundial</a></div>
- </div>
+
+<style>
+.ev{background:#13240C;color:#fff;padding:96px 0}
+.ev h2{color:#fff;max-width:18ch}
+.ev .lead{color:#C9D8BE;font-size:20px;max-width:56ch;margin-bottom:40px}
+.ev-bars{display:grid;gap:22px;max-width:980px}
+.ev-row{display:grid;grid-template-columns:210px minmax(0,1fr) 130px;gap:18px;align-items:center}
+.ev-row .lab{font-weight:700;font-size:16.5px;line-height:1.3}
+.ev-row .lab small{display:block;font-weight:500;color:#A9BC9C;font-size:14px}
+.ev-row .evb{height:46px;border-radius:12px;background:rgba(255,255,255,.07);overflow:hidden}
+.ev-row .evb i{display:block;height:100%;width:0;border-radius:12px;background:var(--c);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.ev-bars.on .evb i{width:var(--w)}
+.ev-row .val{font:800 30px var(--disp);letter-spacing:-.02em;text-align:right;white-space:nowrap}
+.ev-call{margin:34px 0 0;max-width:980px;display:block;background:rgba(255,194,51,.12);border:1px solid rgba(255,194,51,.4);border-radius:18px;padding:18px 22px;font-size:19px;font-weight:700;color:#FFE3A3}
+.ev-call b{color:#FFC233}
+.ev-15{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px}
+.ev-15 h3{grid-column:1/-1;color:#fff;margin:0 0 4px}
+.ev-15 div{border-top:3px solid var(--c);padding-top:16px}
+.ev-15 strong{display:block;font:800 clamp(34px,4.2vw,50px)/1 var(--disp);letter-spacing:-.03em;margin-bottom:10px}
+.ev-15 p{color:#C9D8BE;font-size:16px;margin:0}
+.ev-fn{color:#8FA383;font-size:13.5px;max-width:90ch;margin:28px 0 0}
+.ev-fn a{color:#B8CDA9}
+.ajf{background:#fff;color:var(--ink);border-radius:28px;padding:40px;margin-top:72px}
+.ajf-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 28px;border-bottom:1px solid var(--ln);padding-bottom:24px;margin-bottom:30px}
+.ajf-top img{height:56px;width:auto;display:block}
+.ajf-top p{margin:0;color:var(--mut);font-size:15.5px;max-width:52ch}
+.ajf-s{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px}
+.ajf-s strong{display:block;font:800 clamp(32px,3.6vw,46px)/1 var(--disp);letter-spacing:-.03em;color:#10123A;margin-bottom:12px}
+.ajf-s strong span{color:var(--mut);font-size:.6em}
+.ajf-s p{font-size:16px;color:var(--mut);margin:0}
+.ajf-s q{color:var(--ink);font-weight:600}
+html[lang=es] .ajf-s q{quotes:"«" "»"}
+.ajf-q{display:grid;grid-template-columns:120px minmax(0,1fr);gap:28px;align-items:center;margin-top:36px;background:var(--tint);border-radius:22px;padding:26px 30px}
+.ajf-q img{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block}
+.ajf-q blockquote{margin:0;font:600 clamp(20px,2.2vw,25px)/1.35 var(--disp);letter-spacing:-.01em;color:var(--ink)}
+.ajf-q cite{display:block;font:500 15px Figtree,sans-serif;color:var(--mut);margin-top:12px;font-style:normal}
+.ajf-q cite b{color:var(--ink)}
+.ajf-src{font-size:13.5px;color:var(--mut);margin:22px 0 0}
+@media(max-width:880px){
+ .ev{padding:72px 0}
+ .ev-row{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
+ .ev-row .evb{grid-column:1/-1;grid-row:2;height:34px}
+ .ev-row .val{font-size:24px}
+ .ev-15,.ajf-s{grid-template-columns:1fr}
+ .ajf{padding:28px 22px}
+ .ajf-q{grid-template-columns:72px minmax(0,1fr);gap:18px;padding:22px}
+ .ajf-q img{width:72px;height:72px}
+}
+@media(prefers-reduced-motion:reduce){.ev-row .evb i{transition:none}}
+</style>
+
+<section class="ev" id="impacto"><div class="w">
+<h2>Una vida laboral, dos países</h2>
+<p class="lead">Lo que gana una gerocultora en 30 años de trabajo, neto, en euros de 2026. Misma persona, mismo esfuerzo.</p>
+<div class="ev-bars" role="img" aria-label="En Guinea Ecuatorial: 61.000 €. En España: 480.000 €. Lo que envía a casa: 72.000 €."><div class="ev-row"><div class="lab">En Guinea Ecuatorial<small>con el salario mínimo</small></div><div class="evb"><i style="--w:12.8%;--c:#8FA383"></i></div><div class="val">61.000 €</div></div><div class="ev-row"><div class="lab">En España<small>como gerocultora</small></div><div class="evb"><i style="--w:100%;--c:var(--g2)"></i></div><div class="val">480.000 €</div></div><div class="ev-row"><div class="lab">Lo que envía a casa<small>el 15 % de sus ingresos</small></div><div class="evb"><i style="--w:15%;--c:var(--sun)"></i></div><div class="val">72.000 €</div></div></div>
+<p class="ev-call">Solo lo que envía a su familia <b>supera todo lo que ganaría en Guinea Ecuatorial</b>.</p>
+<div class="ev-15">
+<h3>Las 15 primeras</h3>
+<div style="--c:#8FA383"><strong>88.875 €</strong><p>coste total: formación, visado, viaje y primeros meses.</p></div>
+<div style="--c:var(--g2)"><strong>6,3 M€</strong><p>de ingresos adicionales a lo largo de su vida laboral: 71 veces el coste.</p></div>
+<div style="--c:var(--sun)"><strong>1,08 M€</strong><p>enviados a sus familias en Guinea Ecuatorial.</p></div>
+</div>
+<p class="ev-fn">Cálculo de ekena. Guinea Ecuatorial: salario mínimo de 117.304 FCFA al mes, menos el 4,5 % de seguridad social. España: salario mínimo de 2026, 17.094 € brutos al año, exento de IRPF, menos el 6,48 % de cotizaciones; los convenios del sector suelen pagar algo más. 30 años a jornada completa, sin subidas ni descuento. Remesas: el 15 % de los ingresos, media mundial según el <a href="https://www.ifad.org/en/web/latest/-/sending-money-home-ten-reasons-why-remittances-matter-now-more-than-ever" rel="noopener">FIDA</a>.</p>
+
+<div class="ajf">
+<div class="ajf-top"><img src="ajf-logo.png" alt="Africa Jobs Fund" width="160" height="56"><p>Fondo filantrópico de 100 millones de dólares para crear empleo productivo para africanos, en manufactura para exportación y movilidad laboral internacional.</p></div>
+<div class="ajf-s">
+<div><strong>~2.000 $ <span>frente a</span> ~50.000 $</strong><p><q>Un trabajador africano típico podría ganar ~2.000 $ al año en su país, frente a ~50.000 $ en un país de renta alta</q>, y probablemente enviará miles de dólares a su familia.</p></div>
+<div><strong>×5 a ×30</strong><p>Lo que suben los ingresos al pasar de un país de renta baja a uno de renta alta: <q>la mayor ganancia de ingresos disponible en la economía del desarrollo</q>.</p></div>
+<div><strong>250.000</strong><p>Personas con bajos ingresos en África a las que el fondo quiere duplicar los ingresos de toda su vida.</p></div>
+</div>
+<figure class="ajf-q" style="margin:36px 0 0"><img src="power.jpg" alt="Samantha Power" width="120" height="120"><div><blockquote>«En mi etapa al frente de USAID quedó claro que ayudar a la gente a acceder a mejores empleos […] es una de las herramientas más poderosas que tenemos para sacar a las familias de la pobreza.»</blockquote><cite><b>Samantha Power</b>, exadministradora de USAID y exembajadora de EE. UU. ante la ONU; asesora del Africa Jobs Fund.</cite></div></figure>
+<p class="ajf-src">Fuentes: <a href="https://africajobsfund.com/thesis" rel="noopener">Africa Jobs Fund</a>; <a href="https://africajobsfund.com" rel="noopener">africajobsfund.com</a>; <a href="https://techmoran.com/?p=227504" rel="noopener">TechMoran</a>. Citas traducidas del inglés.</p>
+</div>
 </div></section>
+
+<script>
+(()=>{const b=document.querySelector('.ev-bars');if(!b)return;
+if(!('IntersectionObserver' in window)){b.classList.add('on');return}
+const o=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){b.classList.add('on');o.disconnect()}})},{threshold:.35});o.observe(b)})();
+</script>
+
 
 <section class="team"><div class="w">
  <h2>Quién está detrás</h2>
