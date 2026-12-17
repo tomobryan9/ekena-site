@@ -377,7 +377,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.p
 /* language */
 const T={es:'ekena · Gerocultores de Guinea Ecuatorial para residencias en España',en:'ekena · Care workers from Equatorial Guinea for care homes in Spain'};
 let lang='es';
-try{const q=new URLSearchParams(location.search).get('lang');const st=localStorage.getItem('ekena-lang');lang=q||st||((navigator.language||'es').toLowerCase().startsWith('en')?'en':'es')}catch(e){}
+try{const q=new URLSearchParams(location.search).get('lang');const st=localStorage.getItem('ekena-lang');lang=q||st||'es'}catch(e){}
 function setLang(l){lang=l==='en'?'en':'es';document.documentElement.lang=lang;document.title=T[lang];
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
  document.querySelectorAll('[data-to]').forEach(el=>el.textContent=fmt(+el.dataset.to));
