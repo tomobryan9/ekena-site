@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primer Sueldo · ekena</title>
+<meta name="description" content="Primer Sueldo: invierte en la formación profesional de gerocultoras ecuatoguineanas en España. Cada euro se devuelve sin intereses y forma a la siguiente.">
+<meta property="og:title" content="Primer Sueldo · ekena">
+<meta property="og:description" content="Invierte en el primer sueldo de una ecuatoguineana en España.">
+<meta property="og:url" content="https://ekena.co/primer-sueldo">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2337890B'/%3E%3Cpath d='M30 52h40a20 20 0 1 0-6 16' stroke='white' stroke-width='12' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='80' cy='78' r='7' fill='%23E0281E'/%3E%3Cpath d='M8 86h18L17 70z' fill='%231874CD'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#37890B;--g2:#4FB01A;--gdeep:#1D5206;--b:#1874CD;--r:#E0281E;--sun:#FFC233;
+--tint:#F2F8EC;--ink:#13240C;--mut:#54614C;--ln:#DFE9D6;--disp:"Bricolage Grotesque",Figtree,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);line-height:1.04;margin:0 0 .45em;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.2vw,48px);font-weight:800}h3{font-size:20px;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}a{color:var(--g)}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:8px}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lg-w{display:none}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(19,36,12,.06)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+header svg{height:32px;width:auto;display:block}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;font-size:15px;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--gdeep)}
+
+/* hero */
+.hero{background:var(--gdeep);color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-140px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(79,176,26,.45),transparent 70%)}
+.hero .w{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px 6px 8px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:22px}
+.tag b{background:var(--sun);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:13px}
+.hero h1{font-size:clamp(38px,5.6vw,68px);font-weight:800;margin-bottom:22px}
+.hero p{color:#d6e8c9;font-size:19px}
+.hero .btn{background:#fff;color:var(--ink);margin-top:10px}.hero .btn:hover{background:var(--sun)}
+
+/* ledger */
+.ledger{background:#fff;color:var(--ink);border-radius:26px;padding:28px 28px 24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.ledger h3{font-size:15px;font-family:Figtree,sans-serif;font-weight:700;color:var(--mut);margin-bottom:20px;letter-spacing:0}
+.row{margin-bottom:18px}
+.row .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:600;margin-bottom:8px}
+.row .lab span:last-child{font-family:var(--disp);font-weight:800;font-size:22px;letter-spacing:-.01em}
+.bar{height:22px;border-radius:8px;background:var(--tint);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:8px;width:0;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.bar.in i{width:var(--w)}
+.ratio{display:flex;align-items:baseline;gap:12px;border-top:1px dashed var(--ln);padding-top:16px;margin-top:6px}
+.ratio strong{font-family:var(--disp);font-size:46px;font-weight:800;color:var(--g);line-height:1}
+.ratio span{font-size:15px;color:var(--mut);line-height:1.35}
+.note{font-size:12.5px;color:var(--mut);margin:14px 0 0;line-height:1.45}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.fact{border-radius:22px;padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.fact .n{font-family:var(--disp);font-weight:800;font-size:48px;line-height:1;letter-spacing:-.02em}
+.fact p{margin:12px 0 0;font-size:16px}
+.f1{background:var(--sun)}.f2{background:var(--b);color:#fff}.f3{background:var(--tint)}
+.f2 p{color:#e4efff}
+
+/* flow */
+.alt{background:var(--tint)}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;position:relative}
+.step{background:#fff;border-radius:22px;padding:28px 26px;margin-right:18px;position:relative}
+.step:last-child{margin-right:0}
+.step .k{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;margin-bottom:18px}
+.step:nth-child(1) .k{background:var(--g)}.step:nth-child(2) .k{background:var(--b)}.step:nth-child(3) .k{background:var(--r)}
+.step small{display:block;font-weight:700;color:var(--mut);font-size:13px;margin-bottom:6px}
+.step p{font-size:16px;margin:0}
+.loop{display:flex;align-items:center;gap:10px;margin-top:22px;font-weight:600;color:var(--gdeep)}
+.loop svg{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* evidence */
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.ev>div{border:1px solid var(--ln);border-radius:22px;padding:26px}
+.ev .q{font-family:var(--disp);font-weight:800;font-size:40px;color:var(--b);line-height:1;margin-bottom:12px}
+.ev p{font-size:16px;margin:0 0 12px}
+.ev a{font-size:14px;font-weight:600}
+
+/* pledge */
+.pledge{background:var(--ink);color:#fff}
+.pledge .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.pledge p{color:#c5d3bb}
+.goal{margin-top:26px;background:rgba(255,255,255,.06);border-radius:20px;padding:22px}
+.goal strong{font-family:var(--disp);font-size:44px;font-weight:800;display:block;line-height:1;color:var(--sun)}
+.goal span{color:#c5d3bb;font-size:15px}
+.card{background:#fff;color:var(--ink);border-radius:26px;padding:30px}
+.card h3{margin-bottom:6px}
+.amts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0 8px}
+.amts button{all:unset;cursor:pointer;text-align:center;border:2px solid var(--ln);border-radius:16px;padding:14px 4px;font-family:var(--disp);font-weight:800;font-size:22px;transition:border-color .15s,background .15s}
+.amts button small{display:block;font:600 11.5px Figtree,sans-serif;color:var(--mut);margin-top:3px}
+.amts button[aria-pressed=true]{border-color:var(--g);background:var(--tint)}
+.amts button:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.what{min-height:48px;font-size:15px;color:var(--mut);margin:10px 0 18px}
+.card .btn{width:100%;justify-content:center;padding:15px;font-size:16px}
+.fine{font-size:13px;color:var(--mut);margin:16px 0 0;line-height:1.5}
+footer{background:#0c1708;color:#9fb194;font-size:14px;padding:26px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#cfe0c2}
+
+@media (max-width:900px){
+ .hero .w,.pledge .w{grid-template-columns:1fr;gap:36px}
+ .facts,.ev{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr;gap:14px}.step{margin-right:0}
+ section{padding:64px 0}
+}
+@media (max-width:420px){.amts{grid-template-columns:repeat(2,1fr)}header .btn{padding:9px 14px;font-size:14px}header svg{height:26px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bar i{width:var(--w)}}
+.ratio strong{flex:none}
+.hero .ledger .note,.pledge .card p{color:var(--mut)}
+.hero .ledger .note{font-size:12.5px}
+.lead{font-size:19px;color:var(--mut)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.4 3.4 2 5.5 2s4-.6 5.5-2V11"/><path d="M21.5 9v5"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5.5A1.5 1.5 0 0 0 17.5 4H5a2 2 0 0 0 0 4h14a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6"/><circle cx="16" cy="14" r="1.3"/></symbol>
+<symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+</svg>
+
+<header><div class="w">
+<a href="https://ekena.co" aria-label="ekena, inicio"><span class="lg-c"><svg viewBox="-75 25 670 190" role="img" aria-label="ekena"><path fill="#1874CD" stroke="#1874CD" stroke-width="8" stroke-linejoin="round" d="M-58,196 L-14,196 L-36,158 Z"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M13,150 L87,150 A37,37 0 1 0 71.2,180.3"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M133,53 L133,187 M185,113 L133,163 M149,148 L185,187"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M227,150 L301,150 A37,37 0 1 0 285.2,180.3"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M343,187 L343,113 M343,148 A32,32 0 0 1 407,148 L407,187"/><circle stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" cx="486" cy="150" r="37"/><path stroke="#37890B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M523,113 L523,187"/><circle cx="568" cy="185" r="15" fill="#E0281E"/></svg></span><span class="lg-w"><svg viewBox="-75 25 670 190" role="img" aria-label="ekena"><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" d="M-58,196 L-14,196 L-36,158 Z"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M13,150 L87,150 A37,37 0 1 0 71.2,180.3"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M133,53 L133,187 M185,113 L133,163 M149,148 L185,187"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M227,150 L301,150 A37,37 0 1 0 285.2,180.3"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M343,187 L343,113 M343,148 A32,32 0 0 1 407,148 L407,187"/><circle stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" cx="486" cy="150" r="37"/><path stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M523,113 L523,187"/><circle cx="568" cy="185" r="15" fill="#FFFFFF"/></svg></span></a>
+<a class="btn" href="#aportar">Quiero aportar</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="w">
+ <div>
+  <span class="tag"><b>Primer Sueldo</b>Campaña 2027</span>
+  <h1>Invierte en el primer sueldo de una ecuatoguineana en España.</h1>
+  <p>Financiamos la formación profesional de gerocultoras de Guinea Ecuatorial. Cuando empiezan a trabajar, devuelven el coste sin intereses, y ese dinero forma a la siguiente.</p>
+  <a class="btn" href="#aportar">Quiero aportar</a>
+ </div>
+ <div class="ledger" aria-label="Coste y rendimiento por persona">
+  <h3>Por cada gerocultora, en euros</h3>
+  <div class="row"><div class="lab"><span>Lo que cuesta llegar: formación, visado, primer año</span><span>5.925</span></div><div class="bar"><i style="--w:8.7%;background:var(--r)"></i></div></div>
+  <div class="row"><div class="lab"><span>Lo que gana de más en cinco años</span><span>68.000</span></div><div class="bar"><i style="--w:100%;background:var(--g)"></i></div></div>
+  <div class="ratio"><strong>×11</strong><span>Cada euro invertido se convierte en unos 11 euros de salario adicional para ella.</span></div>
+  <p class="note">Salario de referencia: 17.500 € brutos al año en jornada completa. Comparado con lo que ganaría en Guinea Ecuatorial. Estimación propia de ekena.</p>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>Qué compra tu dinero</h2>
+ <p class="lead">El certificado profesional oficial de atención sociosanitaria: 420 horas, en un centro acreditado por la Comunidad de Madrid. Es la puerta de entrada al empleo en residencias de toda España.</p>
+ <div class="facts">
+  <div class="fact f1"><span class="n">100 €</span><p>pagan 32 horas de su formación profesional.</p></div>
+  <div class="fact f2"><span class="n">1.312 €</span><p>netos al mes: el sueldo de referencia de una gerocultora a jornada completa.</p></div>
+  <div class="fact f3"><span class="n">1.300 €</span><p>pagan una formación completa, de principio a fin.</p></div>
+ </div>
+</div></section>
+
+<section class="alt"><div class="w">
+ <h2>El dinero no se gasta. Circula.</h2>
+ <div class="flow">
+  <div class="step"><div class="k"><svg class="ic"><use href="#i-cap"/></svg></div><small>Paso 1</small><h3>Tu aportación paga la formación</h3><p>Paga su plaza en un centro de formación acreditado: 420 horas de clases y prácticas en residencias.</p></div>
+  <div class="step"><div class="k"><svg class="ic"><use href="#i-wallet"/></svg></div><small>Paso 2</small><h3>Ella trabaja y lo devuelve</h3><p>Con su sueldo en España devuelve el coste de su formación, en cuotas pequeñas y sin intereses.</p></div>
+  <div class="step"><div class="k"><svg class="ic"><use href="#i-loop"/></svg></div><small>Paso 3</small><h3>Lo devuelto forma a la siguiente</h3><p>Cada devolución financia otra plaza. Una misma aportación forma a varias personas a lo largo del tiempo.</p></div>
+ </div>
+ <p class="loop"><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg>Una aportación de 1.300 € puede pagar varias formaciones, una detrás de otra.</p>
+</div></section>
+
+<section><div class="w">
+ <h2>Por qué esto y no otra cosa</h2>
+ <p class="lead">Trabajar en otro país multiplica los ingresos de una persona más que casi cualquier otro programa conocido. La comunidad ecuatoguineana en España lo sabe por experiencia; los economistas lo han medido.</p>
+ <div class="ev">
+  <div><div class="q">×2,7 a ×7</div><p>El mismo trabajador, con la misma formación, gana entre 2,7 y más de 7 veces más al trabajar en Estados Unidos que en su país de origen.</p><a href="https://www.cgdev.org/publication/place-premium-wage-differences-identical-workers-across-us-border-working-paper-148" rel="noopener">Clemens, Montenegro y Pritchett, Center for Global Development</a></div>
+  <div><div class="q">+30–40 %</div><p>Ingresos por persona en los hogares que participaron en el programa de empleo temporal de Nueva Zelanda, frente a los que no participaron.</p><a href="https://blogs.worldbank.org/en/allaboutfinance/the-most-effective-development-intervention-we-have-evidence-for" rel="noopener">Gibson y McKenzie, Banco Mundial</a></div>
+ </div>
+</div></section>
+
+<section class="pledge" id="aportar"><div class="w">
+ <div>
+  <h2>Compromete tu aportación</h2>
+  <p>Estamos recogiendo compromisos para la primera promoción, prevista para 2027. Todavía no cobramos nada: te escribiremos cuando se abran las aportaciones, con el detalle de quién custodia el dinero y cómo se rinde cuentas.</p>
+  <div class="goal"><strong>19.500 €</strong><span>Objetivo: la formación de las 15 primeras gerocultoras.</span></div>
+ </div>
+ <div class="card">
+  <h3>¿Cuánto quieres aportar?</h3>
+  <div class="amts" role="group" aria-label="Importe">
+   <button type="button" data-a="50" aria-pressed="false">50 €<small>16 horas</small></button>
+   <button type="button" data-a="100" aria-pressed="true">100 €<small>32 horas</small></button>
+   <button type="button" data-a="250" aria-pressed="false">250 €<small>80 horas</small></button>
+   <button type="button" data-a="1300" aria-pressed="false">1.300 €<small>Formación completa</small></button>
+  </div>
+  <p class="what" id="what" aria-live="polite"></p>
+  <a class="btn" id="go" href="mailto:hola@ekena.co"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Enviar mi compromiso</a>
+  <p class="fine">Se abrirá un correo a hola@ekena.co con tu compromiso. No es un pago ni te obliga a nada. Para empresas, asociaciones o importes mayores, escríbenos directamente.</p>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 ekena</span><span><a href="https://ekena.co">ekena.co</a> · <a href="mailto:hola@ekena.co">hola@ekena.co</a></span></div></footer>
+
+<script>
+const H={50:'16 horas de formación profesional.',100:'32 horas de formación profesional.',250:'80 horas de formación profesional.',1300:'Una formación completa: 420 horas y el certificado profesional oficial.'};
+const btns=[...document.querySelectorAll('.amts button')],what=document.getElementById('what'),go=document.getElementById('go');
+function set(a){btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.a==a));
+ const eur=Number(a).toLocaleString('es-ES')+' €';
+ what.textContent='Con '+eur+': '+H[a];
+ const s='Primer Sueldo: me comprometo con '+eur;
+ const body='Hola, equipo de ekena:\n\nMe comprometo a aportar '+eur+' a la campaña Primer Sueldo cuando se abran las aportaciones.\n\nNombre:\nCiudad:\nTeléfono (opcional):\n\nGracias.';
+ go.href='mailto:hola@ekena.co?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(body);}
+btns.forEach(b=>b.onclick=()=>set(b.dataset.a));set(100);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.4});
+document.querySelectorAll('.bar').forEach(b=>io.observe(b));
+</script>
+</body>
+</html>
