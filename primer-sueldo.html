@@ -220,84 +220,94 @@ footer a{color:#cfe0c2}
 
 
 <style>
-.ev{background:#13240C;color:#fff;padding:96px 0}
-.ev h2{color:#fff;max-width:18ch}
-.ev .lead{color:#C9D8BE;font-size:20px;max-width:56ch;margin-bottom:40px}
-.ev-bars{display:grid;gap:22px;max-width:980px}
-.ev-row{display:grid;grid-template-columns:210px minmax(0,1fr) 130px;gap:18px;align-items:center}
-.ev-row .lab{font-weight:700;font-size:16.5px;line-height:1.3}
-.ev-row .lab small{display:block;font-weight:500;color:#A9BC9C;font-size:14px}
-.ev-row .evb{height:46px;border-radius:12px;background:rgba(255,255,255,.07);overflow:hidden}
-.ev-row .evb i{display:block;height:100%;width:0;border-radius:12px;background:var(--c);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.ev-bars.on .evb i{width:var(--w)}
-.ev-row .val{font:800 30px var(--disp);letter-spacing:-.02em;text-align:right;white-space:nowrap}
-.ev-call{margin:34px 0 0;max-width:980px;display:block;background:rgba(255,194,51,.12);border:1px solid rgba(255,194,51,.4);border-radius:18px;padding:18px 22px;font-size:19px;font-weight:700;color:#FFE3A3}
-.ev-call b{color:#FFC233}
-.ev-15{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px}
-.ev-15 h3{grid-column:1/-1;color:#fff;margin:0 0 4px}
-.ev-15 div{border-top:3px solid var(--c);padding-top:16px}
-.ev-15 strong{display:block;font:800 clamp(34px,4.2vw,50px)/1 var(--disp);letter-spacing:-.03em;margin-bottom:10px}
-.ev-15 p{color:#C9D8BE;font-size:16px;margin:0}
-.ev-fn{color:#8FA383;font-size:13.5px;max-width:90ch;margin:28px 0 0}
-.ev-fn a{color:#B8CDA9}
-.ajf{background:#fff;color:var(--ink);border-radius:28px;padding:40px;margin-top:72px}
-.ajf-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 28px;border-bottom:1px solid var(--ln);padding-bottom:24px;margin-bottom:30px}
-.ajf-top img{height:56px;width:auto;display:block}
-.ajf-top p{margin:0;color:var(--mut);font-size:15.5px;max-width:52ch}
-.ajf-s{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px}
-.ajf-s strong{display:block;font:800 clamp(32px,3.6vw,46px)/1 var(--disp);letter-spacing:-.03em;color:#10123A;margin-bottom:12px}
-.ajf-s strong span{color:var(--mut);font-size:.6em}
-.ajf-s p{font-size:16px;color:var(--mut);margin:0}
-.ajf-s q{color:var(--ink);font-weight:600}
-html[lang=es] .ajf-s q{quotes:"«" "»"}
-.ajf-q{display:grid;grid-template-columns:120px minmax(0,1fr);gap:28px;align-items:center;margin-top:36px;background:var(--tint);border-radius:22px;padding:26px 30px}
-.ajf-q img{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block}
-.ajf-q blockquote{margin:0;font:600 clamp(20px,2.2vw,25px)/1.35 var(--disp);letter-spacing:-.01em;color:var(--ink)}
-.ajf-q cite{display:block;font:500 15px Figtree,sans-serif;color:var(--mut);margin-top:12px;font-style:normal}
-.ajf-q cite b{color:var(--ink)}
-.ajf-src{font-size:13.5px;color:var(--mut);margin:22px 0 0}
-@media(max-width:880px){
- .ev{padding:72px 0}
- .ev-row{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
- .ev-row .evb{grid-column:1/-1;grid-row:2;height:34px}
- .ev-row .val{font-size:24px}
- .ev-15,.ajf-s{grid-template-columns:1fr}
- .ajf{padding:28px 22px}
- .ajf-q{grid-template-columns:72px minmax(0,1fr);gap:18px;padding:22px}
- .ajf-q img{width:72px;height:72px}
-}
-@media(prefers-reduced-motion:reduce){.ev-row .evb i{transition:none}}
+.ev{--sunc:#FFC233;--grn:#5CC31F;--egc:#9DB38F;background:#13240C;color:#fff;padding:56px 0;position:relative;overflow:hidden}
+.ev .w{position:relative}
+.ev-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:end;margin-bottom:26px}
+.ev-head h2{color:#fff;margin:0;font-size:clamp(30px,3.7vw,46px)}
+.ev-head p{color:#C5D3BC;margin:0;font-size:17px}
+.ev-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px}
+.ev-col{display:grid;gap:16px;align-content:stretch}
+.ev-card{background:#1E3314;border-radius:28px;padding:22px 26px;position:relative;overflow:hidden}
+.ev-card h3{font:600 14.5px Figtree,sans-serif;color:#A9BC9C;margin:0 0 14px;letter-spacing:0}
+/* pictogram */
+.pg{display:grid;gap:14px}
+.pg-row{display:grid;grid-template-columns:128px minmax(0,1fr) 118px;gap:14px;align-items:center}
+.pg-l{font-weight:700;font-size:15.5px;line-height:1.2}
+.pg-l small{display:block;font-weight:500;font-size:13px;color:#A9BC9C}
+.pg-s{display:flex;flex-wrap:wrap;gap:4px}
+.pg-s i{width:15px;height:15px;border-radius:4px;background:var(--c);transform:scale(0);opacity:0;transition:transform .45s cubic-bezier(.3,1.7,.5,1),opacity .2s;transition-delay:calc(var(--i) * 28ms)}
+.ev.on .pg-s i{transform:scale(1);opacity:1}
+.pg-v{font:800 24px var(--disp);text-align:right;white-space:nowrap;letter-spacing:-.02em}
+.pg-row.hl .pg-l,.pg-row.hl .pg-v{color:var(--sunc)}
+.pg-key{display:flex;align-items:center;gap:8px;font-size:13px;color:#A9BC9C;margin-top:12px}
+.pg-key i{width:12px;height:12px;border-radius:3px;background:#C5D3BC;display:inline-block}
+.ev-call{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:rgba(255,194,51,.13);color:#FFE3A3;font-weight:700;font-size:16.5px;opacity:0;transform:translateY(8px);transition:opacity .5s 1.9s,transform .5s 1.9s}
+.ev.on .ev-call{opacity:1;transform:none}
+.ev-call b{color:var(--sunc)}
+/* 15 */
+.ev-15 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ev-15 li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:10px}
+.ev-15 li:last-child{border:0;padding-bottom:0}
+.ev-15 strong{font:800 clamp(24px,2.4vw,30px)/1 var(--disp);letter-spacing:-.03em;color:var(--c);font-variant-numeric:tabular-nums}
+.ev-15 .lb{font-size:14px;color:#C5D3BC;line-height:1.35}
+/* AJF strip */
+.ajf2{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;align-items:stretch}
+.ajf2>div{background:#1E3314;border-radius:22px;padding:16px 20px}
+.ajf2 .lg{background:#fff;display:grid;place-items:center;padding:14px 18px}
+.ajf2 .lg img{height:44px;width:auto;display:block}
+.ajf2 strong{display:block;font:800 22px/1.05 var(--disp);letter-spacing:-.02em;margin-bottom:6px;color:#fff}
+.ajf2 p{margin:0;font-size:13.5px;color:#A9BC9C;line-height:1.35}
+.pw{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;background:#24401A!important;margin:0}
+.pw img{width:64px;height:64px;border-radius:50%;object-fit:cover;display:block}
+.pw q{display:block;font:600 14.5px/1.32 var(--disp);color:#fff}
+.pw small{display:block;margin-top:6px;font-size:12px;color:#A9BC9C}
+.ajf2>div{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.ajf2>div:hover,.ev-card:hover{transform:translateY(-4px)}
+.ev-15 strong .es,.ev-15 strong .en{font:inherit}
+.ev-card{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.ev-how{margin-top:10px;font-size:13px;color:#8FA383}
+.ev-head .ev-how{margin-top:8px}
+.ev-how summary{cursor:pointer;color:#B8CDA9;font-weight:600;width:max-content}
+.ev-how p{max-width:none;margin:8px 0 0}
+.ev-how a{color:#B8CDA9}
+html[lang=es] .ev q{quotes:"«" "»"}
+@media(max-width:1000px){.ajf2{grid-template-columns:repeat(3,minmax(0,1fr))}.ajf2 .lg{grid-column:span 3;justify-items:start}}
+@media(max-width:880px){.ev{padding:64px 0}.ev-head,.ev-grid{grid-template-columns:1fr}.ev-head{gap:12px}
+ .pg-row{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}.pg-s{grid-column:1/-1;grid-row:2}.pg-s i{width:13px;height:13px}
+ .ajf2{grid-template-columns:1fr}.ajf2 .lg{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.pg-s i,.ev-call{transition:none}}
 </style>
 
 <section class="ev" id="impacto"><div class="w">
-<h2>Una vida laboral, dos países</h2>
-<p class="lead">Lo que gana una gerocultora en 30 años de trabajo, neto, en euros de 2026. Misma persona, mismo esfuerzo.</p>
-<div class="ev-bars" role="img" aria-label="En Guinea Ecuatorial: 61.000 €. En España: 480.000 €. Lo que envía a casa: 72.000 €."><div class="ev-row"><div class="lab">En Guinea Ecuatorial<small>con el salario mínimo</small></div><div class="evb"><i style="--w:12.8%;--c:#8FA383"></i></div><div class="val">61.000 €</div></div><div class="ev-row"><div class="lab">En España<small>como gerocultora</small></div><div class="evb"><i style="--w:100%;--c:var(--g2)"></i></div><div class="val">480.000 €</div></div><div class="ev-row"><div class="lab">Lo que envía a casa<small>el 15 % de sus ingresos</small></div><div class="evb"><i style="--w:15%;--c:var(--sun)"></i></div><div class="val">72.000 €</div></div></div>
-<p class="ev-call">Solo lo que envía a su familia <b>supera todo lo que ganaría en Guinea Ecuatorial</b>.</p>
-<div class="ev-15">
-<h3>Las 15 primeras</h3>
-<div style="--c:#8FA383"><strong>88.875 €</strong><p>coste total: formación, visado, viaje y primeros meses.</p></div>
-<div style="--c:var(--g2)"><strong>6,3 M€</strong><p>de ingresos adicionales a lo largo de su vida laboral: 71 veces el coste.</p></div>
-<div style="--c:var(--sun)"><strong>1,08 M€</strong><p>enviados a sus familias en Guinea Ecuatorial.</p></div>
+<div class="ev-head"><h2>Una vida laboral, dos países</h2><div><p>Lo que gana una gerocultora en 30 años de trabajo, neto, en euros de 2026.</p><details class="ev-how"><summary>Cómo lo calculamos</summary><p>Guinea Ecuatorial: salario mínimo de 117.304 FCFA al mes, menos el 4,5 % de seguridad social. España: salario mínimo de 2026 (17.094 € brutos al año, exento de IRPF), menos el 6,48 % de cotizaciones; los convenios del sector suelen pagar algo más. 30 años a jornada completa, sin subidas ni descuento. Remesas: el 15 % de los ingresos, media mundial según el FIDA. Datos del Africa Jobs Fund: <a href="https://africajobsfund.com/thesis" rel="noopener">africajobsfund.com</a>. Cita de Samantha Power traducida del inglés (<a href="https://techmoran.com/?p=227504" rel="noopener">TechMoran</a>). <a href="https://www.ifad.org/en/web/latest/-/sending-money-home-ten-reasons-why-remittances-matter-now-more-than-ever" rel="noopener">FIDA / IFAD</a>.</p></details></div></div>
+<div class="ev-grid">
+<div class="ev-card"><h3>Ingresos en toda su vida laboral</h3><div class="pg"><div class="pg-row"><div class="pg-l">Guinea Ecuatorial<small>salario mínimo</small></div><div class="pg-s" aria-hidden="true"><i style="--i:0;--c:var(--egc)"></i><i style="--i:1;--c:var(--egc)"></i><i style="--i:2;--c:var(--egc)"></i><i style="--i:3;--c:var(--egc)"></i><i style="--i:4;--c:var(--egc)"></i><i style="--i:5;--c:var(--egc)"></i></div><div class="pg-v"><span data-cu="61000" data-f="e">61.000 €</span></div></div><div class="pg-row"><div class="pg-l">España<small>gerocultora</small></div><div class="pg-s" aria-hidden="true"><i style="--i:6;--c:var(--grn)"></i><i style="--i:7;--c:var(--grn)"></i><i style="--i:8;--c:var(--grn)"></i><i style="--i:9;--c:var(--grn)"></i><i style="--i:10;--c:var(--grn)"></i><i style="--i:11;--c:var(--grn)"></i><i style="--i:12;--c:var(--grn)"></i><i style="--i:13;--c:var(--grn)"></i><i style="--i:14;--c:var(--grn)"></i><i style="--i:15;--c:var(--grn)"></i><i style="--i:16;--c:var(--grn)"></i><i style="--i:17;--c:var(--grn)"></i><i style="--i:18;--c:var(--grn)"></i><i style="--i:19;--c:var(--grn)"></i><i style="--i:20;--c:var(--grn)"></i><i style="--i:21;--c:var(--grn)"></i><i style="--i:22;--c:var(--grn)"></i><i style="--i:23;--c:var(--grn)"></i><i style="--i:24;--c:var(--grn)"></i><i style="--i:25;--c:var(--grn)"></i><i style="--i:26;--c:var(--grn)"></i><i style="--i:27;--c:var(--grn)"></i><i style="--i:28;--c:var(--grn)"></i><i style="--i:29;--c:var(--grn)"></i><i style="--i:30;--c:var(--grn)"></i><i style="--i:31;--c:var(--grn)"></i><i style="--i:32;--c:var(--grn)"></i><i style="--i:33;--c:var(--grn)"></i><i style="--i:34;--c:var(--grn)"></i><i style="--i:35;--c:var(--grn)"></i><i style="--i:36;--c:var(--grn)"></i><i style="--i:37;--c:var(--grn)"></i><i style="--i:38;--c:var(--grn)"></i><i style="--i:39;--c:var(--grn)"></i><i style="--i:40;--c:var(--grn)"></i><i style="--i:41;--c:var(--grn)"></i><i style="--i:42;--c:var(--grn)"></i><i style="--i:43;--c:var(--grn)"></i><i style="--i:44;--c:var(--grn)"></i><i style="--i:45;--c:var(--grn)"></i><i style="--i:46;--c:var(--grn)"></i><i style="--i:47;--c:var(--grn)"></i><i style="--i:48;--c:var(--grn)"></i><i style="--i:49;--c:var(--grn)"></i><i style="--i:50;--c:var(--grn)"></i><i style="--i:51;--c:var(--grn)"></i><i style="--i:52;--c:var(--grn)"></i><i style="--i:53;--c:var(--grn)"></i></div><div class="pg-v"><span data-cu="480000" data-f="e">480.000 €</span></div></div><div class="pg-row hl"><div class="pg-l">Envía a casa<small>15 % de su sueldo</small></div><div class="pg-s" aria-hidden="true"><i style="--i:54;--c:var(--sunc)"></i><i style="--i:55;--c:var(--sunc)"></i><i style="--i:56;--c:var(--sunc)"></i><i style="--i:57;--c:var(--sunc)"></i><i style="--i:58;--c:var(--sunc)"></i><i style="--i:59;--c:var(--sunc)"></i><i style="--i:60;--c:var(--sunc)"></i></div><div class="pg-v"><span data-cu="72000" data-f="e">72.000 €</span></div></div></div>
+<div class="pg-key"><i></i>= 10.000 €</div>
+<p class="ev-call">Solo lo que envía a casa <b>supera todo lo que ganaría en Guinea Ecuatorial</b>.</p></div>
+<div class="ev-col"><div class="ev-card ev-15"><h3>Las 15 primeras</h3><ul>
+<li><strong style="--c:#C5D3BC"><span data-cu="88875" data-f="e">88.875 €</span></strong><span class="lb">coste total, de la formación al primer sueldo</span></li>
+<li><strong style="--c:var(--grn)"><span data-cu="6271619" data-f="m">6,3 M€</span></strong><span class="lb">más de ingresos, en toda su vida laboral</span></li>
+<li><strong style="--c:var(--sunc)"><span data-cu="1079076" data-f="m">1,08 M€</span></strong><span class="lb">enviados a sus familias</span></li>
+</ul></div>
+<figure class="ev-card pw"><img src="power.jpg" alt="Samantha Power" width="64" height="64"><figcaption><q>Ayudar a la gente a acceder a mejores empleos […] es una de las herramientas más poderosas que tenemos para sacar a las familias de la pobreza.</q><small>Samantha Power, exdirectora de USAID, asesora del Africa Jobs Fund</small></figcaption></figure>
+</div></div>
+<div class="ajf2">
+<div class="lg"><a href="https://africajobsfund.com" rel="noopener"><img src="ajf-logo.png" alt="Africa Jobs Fund" width="125" height="44"></a></div>
+<div><strong>~2.000 $ → ~50.000 $</strong><p>ingresos anuales de un trabajador africano típico, en casa y en un país de renta alta</p></div>
+<div><strong>×5 a ×30</strong><p><q>la mayor ganancia de ingresos disponible en la economía del desarrollo</q></p></div>
+<div><strong>250.000</strong><p>africanos a los que el fondo quiere duplicar los ingresos de por vida</p></div>
 </div>
-<p class="ev-fn">Cálculo de ekena. Guinea Ecuatorial: salario mínimo de 117.304 FCFA al mes, menos el 4,5 % de seguridad social. España: salario mínimo de 2026, 17.094 € brutos al año, exento de IRPF, menos el 6,48 % de cotizaciones; los convenios del sector suelen pagar algo más. 30 años a jornada completa, sin subidas ni descuento. Remesas: el 15 % de los ingresos, media mundial según el <a href="https://www.ifad.org/en/web/latest/-/sending-money-home-ten-reasons-why-remittances-matter-now-more-than-ever" rel="noopener">FIDA</a>.</p>
 
-<div class="ajf">
-<div class="ajf-top"><img src="ajf-logo.png" alt="Africa Jobs Fund" width="160" height="56"><p>Fondo filantrópico de 100 millones de dólares para crear empleo productivo para africanos, en manufactura para exportación y movilidad laboral internacional.</p></div>
-<div class="ajf-s">
-<div><strong>~2.000 $ <span>frente a</span> ~50.000 $</strong><p><q>Un trabajador africano típico podría ganar ~2.000 $ al año en su país, frente a ~50.000 $ en un país de renta alta</q>, y probablemente enviará miles de dólares a su familia.</p></div>
-<div><strong>×5 a ×30</strong><p>Lo que suben los ingresos al pasar de un país de renta baja a uno de renta alta: <q>la mayor ganancia de ingresos disponible en la economía del desarrollo</q>.</p></div>
-<div><strong>250.000</strong><p>Personas con bajos ingresos en África a las que el fondo quiere duplicar los ingresos de toda su vida.</p></div>
-</div>
-<figure class="ajf-q" style="margin:36px 0 0"><img src="power.jpg" alt="Samantha Power" width="120" height="120"><div><blockquote>«En mi etapa al frente de USAID quedó claro que ayudar a la gente a acceder a mejores empleos […] es una de las herramientas más poderosas que tenemos para sacar a las familias de la pobreza.»</blockquote><cite><b>Samantha Power</b>, exadministradora de USAID y exembajadora de EE. UU. ante la ONU; asesora del Africa Jobs Fund.</cite></div></figure>
-<p class="ajf-src">Fuentes: <a href="https://africajobsfund.com/thesis" rel="noopener">Africa Jobs Fund</a>; <a href="https://africajobsfund.com" rel="noopener">africajobsfund.com</a>; <a href="https://techmoran.com/?p=227504" rel="noopener">TechMoran</a>. Citas traducidas del inglés.</p>
-</div>
 </div></section>
 
 <script>
-(()=>{const b=document.querySelector('.ev-bars');if(!b)return;
-if(!('IntersectionObserver' in window)){b.classList.add('on');return}
-const o=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){b.classList.add('on');o.disconnect()}})},{threshold:.35});o.observe(b)})();
+(()=>{const s=document.querySelector('section.ev');if(!s)return;
+const nf=(v,f,l)=>f=='m'?(l=='en'?'€'+(v/1e6).toFixed(v<2e6?2:1)+'m':(v/1e6).toLocaleString('es-ES',{minimumFractionDigits:v<2e6?2:1,maximumFractionDigits:v<2e6?2:1})+' M€'):(l=='en'?'€'+Math.round(v).toLocaleString('en-GB'):Math.round(v).toLocaleString('es-ES')+' €');
+const go=()=>{s.classList.add('on');const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+s.querySelectorAll('[data-cu]').forEach(el=>{const to=+el.dataset.cu,f=el.dataset.f,l=el.closest('.en')?'en':'es';if(red){el.textContent=nf(to,f,l);return}
+const t0=performance.now(),d=1600;const st=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=nf(to*e,f,l);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)})};
+if(!('IntersectionObserver' in window)){go();return}
+const o=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){go();o.disconnect()}})},{threshold:.3});o.observe(s)})();
 </script>
 
 
